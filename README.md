@@ -4,7 +4,7 @@ Data Structures & Algorithms problems, solved in Java, organized by topic. Each 
 
 The goal is to keep this genuinely useful as a reference — not just for me, but for anyone else preparing for the same kind of problems.
 
-## Problems Solved: 70
+## Problems Solved: 71
 
 ### Arrays & Hashing
 - [Two Sum](arrays-hashing/two-sum) — hashmap, O(n)
@@ -78,6 +78,7 @@ The goal is to keep this genuinely useful as a reference — not just for me, bu
 - [Subsets](backtracking/subsets) — include/exclude backtracking, O(n * 2^n)
 - [Permutations](backtracking/permutations) — backtracking with a used array, O(n * n!) — Medium, solved 2026-10-18
 - [Word Search](backtracking/word-search) — DFS backtracking with in-place visited marking, O(m*n*3^L) — Medium, solved 2026-11-06
+- [Combination Sum](backtracking/combination-sum) — sorted candidates, backtracking with reuse of the same index and early break, O(N^(T/M)) time, O(T/M) space — Medium, solved 2026-11-29
 
 ### Heap
 - [Kth Largest Element in an Array](heap/kth-largest-element) — min-heap capped at size k, O(n log k)
