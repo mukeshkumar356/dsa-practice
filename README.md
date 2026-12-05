@@ -4,7 +4,7 @@ Data Structures & Algorithms problems, solved in Java, organized by topic. Each 
 
 The goal is to keep this genuinely useful as a reference — not just for me, but for anyone else preparing for the same kind of problems.
 
-## Problems Solved: 76
+## Problems Solved: 77
 
 ### Arrays & Hashing
 - [Two Sum](arrays-hashing/two-sum) — hashmap, O(n)
@@ -42,6 +42,7 @@ The goal is to keep this genuinely useful as a reference — not just for me, bu
 - [Construct Binary Tree from Preorder and Inorder Traversal](trees/construct-binary-tree-preorder-inorder) — recursive split on inorder root index with value→index hash map, O(n) — Medium, solved 2026-11-11
 - [Kth Smallest Element in a BST](trees/kth-smallest-element-in-bst) — iterative inorder traversal with a stack, stops after k pops, O(h + k) time, O(h) space — Medium, solved 2026-11-22
 - [Serialize and Deserialize Binary Tree](trees/serialize-deserialize-binary-tree) — preorder DFS with `#` null markers, rebuild by consuming tokens in order, O(n) time, O(n) space — Hard, solved 2026-12-03
+- [Binary Tree Right Side View](trees/binary-tree-right-side-view) — level-order BFS, take the last node of each level, O(n) time, O(w) space — Medium, solved 2026-12-05
 
 ### Dynamic Programming
 - [Longest Common Subsequence](dynamic-programming/longest-common-subsequence) — 2D DP table, O(m*n)
