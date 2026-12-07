@@ -4,7 +4,7 @@ Data Structures & Algorithms problems, solved in Java, organized by topic. Each 
 
 The goal is to keep this genuinely useful as a reference — not just for me, but for anyone else preparing for the same kind of problems.
 
-## Problems Solved: 78
+## Problems Solved: 79
 
 ### Arrays & Hashing
 - [Two Sum](arrays-hashing/two-sum) — hashmap, O(n)
@@ -70,6 +70,7 @@ The goal is to keep this genuinely useful as a reference — not just for me, bu
 - [Median of Two Sorted Arrays](binary-search/median-of-two-sorted-arrays) — binary search on partition of smaller array, O(log(min(m,n))) — Hard, solved 2026-10-22
 - [Koko Eating Bananas](binary-search/koko-eating-bananas) — binary search on the answer (speed), O(n log max) time, O(1) space — Medium, solved 2026-11-13
 - [Search a 2D Matrix](binary-search/search-a-2d-matrix) — binary search over the flattened m*n index space, O(log(m*n)) time, O(1) space — Medium, solved 2026-12-02
+- [Find Minimum in Rotated Sorted Array](binary-search/find-minimum-in-rotated-sorted-array) — binary search comparing mid with right end, O(log n) time, O(1) space — Medium, solved 2026-12-07
 
 ### Sliding Window
 - [Longest Substring Without Repeating Characters](sliding-window/longest-substring-without-repeating) — sliding window + hashmap, O(n)
