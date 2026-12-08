@@ -4,7 +4,7 @@ Data Structures & Algorithms problems, solved in Java, organized by topic. Each 
 
 The goal is to keep this genuinely useful as a reference — not just for me, but for anyone else preparing for the same kind of problems.
 
-## Problems Solved: 79
+## Problems Solved: 80
 
 ### Arrays & Hashing
 - [Two Sum](arrays-hashing/two-sum) — hashmap, O(n)
@@ -101,6 +101,7 @@ The goal is to keep this genuinely useful as a reference — not just for me, bu
 ### Intervals
 - [Merge Intervals](intervals/merge-intervals) — sort + linear merge, O(n log n)
 - [Insert Interval](intervals/insert-interval) — single pass: copy before, merge overlaps, copy after, O(n) — Medium, solved 2026-11-09
+- [Non-overlapping Intervals](intervals/non-overlapping-intervals) — greedy: sort by end time, drop any interval starting before the last kept end, O(n log n) time, O(1) extra space — Medium, solved 2026-12-08
 
 ### Bit Manipulation
 - [Single Number](bit-manipulation/single-number) — XOR trick, O(n)
