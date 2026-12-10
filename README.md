@@ -4,7 +4,7 @@ Data Structures & Algorithms problems, solved in Java, organized by topic. Each 
 
 The goal is to keep this genuinely useful as a reference — not just for me, but for anyone else preparing for the same kind of problems.
 
-## Problems Solved: 81
+## Problems Solved: 82
 
 ### Arrays & Hashing
 - [Two Sum](arrays-hashing/two-sum) — hashmap, O(n)
@@ -111,6 +111,7 @@ The goal is to keep this genuinely useful as a reference — not just for me, bu
 
 ### Recursion
 - [Climbing Stairs](recursion/climbing-stairs) — Fibonacci recurrence with memoization, O(n)
+- [Pow(x, n)](recursion/pow-x-n) — recursive exponentiation by squaring, long exponent to handle Integer.MIN_VALUE, O(log n) time, O(log n) space — Medium, solved 2026-12-10
 
 ### Union-Find
 - [Number of Provinces](union-find/number-of-provinces) — disjoint set union, O(n^2 * alpha(n))
