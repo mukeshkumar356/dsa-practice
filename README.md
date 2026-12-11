@@ -4,7 +4,7 @@ Data Structures & Algorithms problems, solved in Java, organized by topic. Each 
 
 The goal is to keep this genuinely useful as a reference — not just for me, but for anyone else preparing for the same kind of problems.
 
-## Problems Solved: 82
+## Problems Solved: 83
 
 ### Arrays & Hashing
 - [Two Sum](arrays-hashing/two-sum) — hashmap, O(n)
@@ -19,6 +19,7 @@ The goal is to keep this genuinely useful as a reference — not just for me, bu
 - [Longest Palindromic Substring](strings/longest-palindromic-substring) — expand around center, O(n^2) time, O(1) space — Medium, solved 2026-10-20
 - [String to Integer (atoi)](strings/string-to-integer-atoi) — single-pass scan with pre-multiplication overflow check, O(n) time, O(1) space — Medium, solved 2026-11-04
 - [Palindromic Substrings](strings/palindromic-substrings) — expand around each of the 2n-1 centers, count matches, O(n^2) time, O(1) space — Medium, solved 2026-11-30
+- [Valid Palindrome](strings/valid-palindrome) — two pointers from both ends skipping non-alphanumerics, O(n) time, O(1) space — Easy, solved 2026-12-11
 
 ### Stacks
 - [Valid Parentheses](stacks/valid-parentheses) — stack matching, O(n)
