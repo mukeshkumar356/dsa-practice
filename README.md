@@ -4,7 +4,7 @@ Data Structures & Algorithms problems, solved in Java, organized by topic. Each 
 
 The goal is to keep this genuinely useful as a reference — not just for me, but for anyone else preparing for the same kind of problems.
 
-## Problems Solved: 90
+## Problems Solved: 91
 
 ### Arrays & Hashing
 - [Two Sum](arrays-hashing/two-sum) — hashmap, O(n)
@@ -36,6 +36,7 @@ The goal is to keep this genuinely useful as a reference — not just for me, bu
 - [Merge Two Sorted Lists](linked-list/merge-two-sorted-lists) — dummy head + tail pointer splicing nodes, O(m+n) time, O(1) space — Easy, solved 2026-11-18
 - [Remove Nth Node From End of List](linked-list/remove-nth-node-from-end) — two pointers with dummy head, n+1 gap, single pass, O(L) time, O(1) space — Medium, solved 2026-12-01
 - [Copy List with Random Pointer](linked-list/copy-list-with-random-pointer) — two-pass hash map from original node to clone, O(n) time, O(n) space — Medium, solved 2026-12-15
+- [Add Two Numbers](linked-list/add-two-numbers) — walk both lists adding digits plus carry, dummy head + tail, loop until lists and carry are exhausted, O(max(m,n)) time, O(1) extra space — Medium, solved 2026-12-19
 
 ### Trees
 - [Binary Tree Level Order Traversal](trees/binary-tree-level-order-traversal) — BFS, O(n)
