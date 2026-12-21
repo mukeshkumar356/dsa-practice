@@ -4,7 +4,7 @@ Data Structures & Algorithms problems, solved in Java, organized by topic. Each 
 
 The goal is to keep this genuinely useful as a reference — not just for me, but for anyone else preparing for the same kind of problems.
 
-## Problems Solved: 92
+## Problems Solved: 93
 
 ### Arrays & Hashing
 - [Two Sum](arrays-hashing/two-sum) — hashmap, O(n)
@@ -132,6 +132,7 @@ The goal is to keep this genuinely useful as a reference — not just for me, bu
 
 ### Prefix Sum
 - [Subarray Sum Equals K](prefix-sum/subarray-sum-equals-k) — prefix sum + hashmap, O(n)
+- [Contiguous Array](prefix-sum/contiguous-array) — map 0 to -1, prefix sum + hashmap of first-seen index, O(n) time, O(n) space — Medium, solved 2026-12-21
 ### Sorting
 - [Sort Colors](sorting/sort-colors) — Dutch National Flag three-way partition, O(n) time, O(1) space — Medium, solved 2026-11-07
 - [Sort an Array](sorting/sort-an-array) — top-down merge sort with a shared buffer, stable, O(n log n) time, O(n) space — Medium, solved 2026-12-13
