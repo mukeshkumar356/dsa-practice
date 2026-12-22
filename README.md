@@ -4,7 +4,7 @@ Data Structures & Algorithms problems, solved in Java, organized by topic. Each 
 
 The goal is to keep this genuinely useful as a reference — not just for me, but for anyone else preparing for the same kind of problems.
 
-## Problems Solved: 93
+## Problems Solved: 94
 
 ### Arrays & Hashing
 - [Two Sum](arrays-hashing/two-sum) — hashmap, O(n)
@@ -105,6 +105,7 @@ The goal is to keep this genuinely useful as a reference — not just for me, bu
 - [Container With Most Water](two-pointers/container-with-most-water) — two pointers from both ends, O(n)
 - [Trapping Rain Water](two-pointers/trapping-rain-water) — two pointers with running left/right max, O(n) time, O(1) space — Hard, solved 2026-10-13
 - [3Sum](two-pointers/3sum) — sort + fix first element, two pointers on the rest with duplicate skipping, O(n^2) time, O(1) extra space — Medium, solved 2026-11-23
+- [Two Sum II - Input Array Is Sorted](two-pointers/two-sum-ii) — two pointers from both ends moving toward the target sum, O(n) time, O(1) space — Medium, solved 2026-12-22
 
 ### Intervals
 - [Merge Intervals](intervals/merge-intervals) — sort + linear merge, O(n log n)
