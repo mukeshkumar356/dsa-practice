@@ -4,7 +4,7 @@ Data Structures & Algorithms problems, solved in Java, organized by topic. Each 
 
 The goal is to keep this genuinely useful as a reference — not just for me, but for anyone else preparing for the same kind of problems.
 
-## Problems Solved: 94
+## Problems Solved: 95
 
 ### Arrays & Hashing
 - [Two Sum](arrays-hashing/two-sum) — hashmap, O(n)
@@ -14,6 +14,7 @@ The goal is to keep this genuinely useful as a reference — not just for me, bu
 - [Longest Consecutive Sequence](arrays-hashing/longest-consecutive-sequence) — hash set, count only from sequence starts, O(n) time, O(n) space — Medium, solved 2026-11-12
 - [Best Time to Buy and Sell Stock](arrays-hashing/best-time-to-buy-and-sell-stock) — single pass tracking min price so far, O(n) time, O(1) space — Easy, solved 2026-11-26
 - [Valid Sudoku](arrays-hashing/valid-sudoku) — one pass with row/column/box bitmasks, O(1) time and space for the fixed 9x9 board — Medium, solved 2026-12-09
+- [Spiral Matrix](arrays-hashing/spiral-matrix) — four shrinking boundaries, walk each edge of the layer with guards for single row/column, O(m*n) time, O(1) extra space — Medium, solved 2026-12-23
 
 ### Strings
 - [Longest Palindromic Substring](strings/longest-palindromic-substring) — expand around center, O(n^2) time, O(1) space — Medium, solved 2026-10-20
