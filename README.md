@@ -4,7 +4,7 @@ Data Structures & Algorithms problems, solved in Java, organized by topic. Each 
 
 The goal is to keep this genuinely useful as a reference — not just for me, but for anyone else preparing for the same kind of problems.
 
-## Problems Solved: 96
+## Problems Solved: 97
 
 ### Arrays & Hashing
 - [Two Sum](arrays-hashing/two-sum) — hashmap, O(n)
@@ -28,6 +28,7 @@ The goal is to keep this genuinely useful as a reference — not just for me, bu
 - [Largest Rectangle in Histogram](stacks/largest-rectangle-in-histogram) — monotonic increasing stack with sentinel, O(n) — Hard, solved 2026-10-23
 - [Evaluate Reverse Polish Notation](stacks/evaluate-reverse-polish-notation) — operand stack, pop right then left operand, O(n) time, O(n) space — Medium, solved 2026-11-15
 - [Min Stack](stacks/min-stack) — main stack + running-minimum stack, O(1) per operation, O(n) space — Medium, solved 2026-11-24
+- [Implement Queue using Stacks](stacks/implement-queue-using-stacks) — in/out stacks, transfer to out only when empty, amortized O(1) per op, O(n) space — Easy, solved 2026-12-25
 
 ### Linked List
 - [Reverse Linked List](linked-list/reverse-linked-list) — iterative pointer reversal, O(n)
