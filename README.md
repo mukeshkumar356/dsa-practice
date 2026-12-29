@@ -4,7 +4,7 @@ Data Structures & Algorithms problems, solved in Java, organized by topic. Each 
 
 The goal is to keep this genuinely useful as a reference — not just for me, but for anyone else preparing for the same kind of problems.
 
-## Problems Solved: 100
+## Problems Solved: 101
 
 ### Arrays & Hashing
 - [Two Sum](arrays-hashing/two-sum) — hashmap, O(n)
@@ -124,6 +124,7 @@ The goal is to keep this genuinely useful as a reference — not just for me, bu
 - [Counting Bits](bit-manipulation/counting-bits) — DP on bits, ans[i] = ans[i>>1] + (i&1), O(n) — Easy, solved 2026-10-27
 - [Missing Number](bit-manipulation/missing-number) — XOR all indices and values so present numbers cancel, O(n) time, O(1) space — Easy, solved 2026-11-28
 - [Reverse Bits](bit-manipulation/reverse-bits) — shift result left and append lowest bit of n 32 times, unsigned right shift on n, O(1) time, O(1) space — Easy, solved 2026-12-17
+- [Number of 1 Bits](bit-manipulation/number-of-1-bits) — Brian Kernighan's trick, n & (n-1) clears lowest set bit, loop once per set bit, O(k) time (k ≤ 32), O(1) space — Easy, solved 2026-12-29
 
 ### Recursion
 - [Climbing Stairs](recursion/climbing-stairs) — Fibonacci recurrence with memoization, O(n)
