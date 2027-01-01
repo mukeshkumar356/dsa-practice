@@ -4,7 +4,7 @@ Data Structures & Algorithms problems, solved in Java, organized by topic. Each 
 
 The goal is to keep this genuinely useful as a reference — not just for me, but for anyone else preparing for the same kind of problems.
 
-## Problems Solved: 103
+## Problems Solved: 104
 
 ### Arrays & Hashing
 - [Two Sum](arrays-hashing/two-sum) — hashmap, O(n)
@@ -65,6 +65,7 @@ The goal is to keep this genuinely useful as a reference — not just for me, bu
 - [Partition Equal Subset Sum](dynamic-programming/partition-equal-subset-sum) — 0/1 knapsack boolean DP over target = sum/2, O(n * sum) time, O(sum) space — Medium, solved 2026-11-27
 - [Unique Paths](dynamic-programming/unique-paths) — 1D rolling-row DP, paths[j] += paths[j-1], O(m*n) time, O(n) space — Medium, solved 2026-12-04
 - [House Robber](dynamic-programming/house-robber) — rolling DP, best[i] = max(skip, best[i-2] + nums[i]), O(n) time, O(1) space — Medium, solved 2026-12-27
+- [Coin Change II](dynamic-programming/coin-change-ii) — 1D unbounded-knapsack counting DP, coins in the outer loop so combinations (not permutations) are counted, O(n * amount) time, O(amount) space — Medium, solved 2027-01-01
 
 ### Graphs
 - [Number of Islands](graphs/number-of-islands) — DFS flood fill, O(rows*cols)
