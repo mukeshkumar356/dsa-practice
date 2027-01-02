@@ -4,7 +4,7 @@ Data Structures & Algorithms problems, solved in Java, organized by topic. Each 
 
 The goal is to keep this genuinely useful as a reference — not just for me, but for anyone else preparing for the same kind of problems.
 
-## Problems Solved: 104
+## Problems Solved: 105
 
 ### Arrays & Hashing
 - [Two Sum](arrays-hashing/two-sum) — hashmap, O(n)
@@ -52,6 +52,7 @@ The goal is to keep this genuinely useful as a reference — not just for me, bu
 - [Binary Tree Right Side View](trees/binary-tree-right-side-view) — level-order BFS, take the last node of each level, O(n) time, O(w) space — Medium, solved 2026-12-05
 - [Invert Binary Tree](trees/invert-binary-tree) — recursive DFS, invert both subtrees then swap them, O(n) time, O(h) space — Easy, solved 2026-12-18
 - [Subtree of Another Tree](trees/subtree-of-another-tree) — DFS over root, run a same-tree comparison at each node, O(m*n) time, O(h) space — Easy, solved 2026-12-30
+- [Count Good Nodes in Binary Tree](trees/count-good-nodes-in-binary-tree) — DFS carrying the max value on the path, node is good if val >= max, O(n) time, O(h) space — Medium, solved 2027-01-02
 
 ### Dynamic Programming
 - [Longest Common Subsequence](dynamic-programming/longest-common-subsequence) — 2D DP table, O(m*n)
